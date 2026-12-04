@@ -70,4 +70,11 @@ Também foi desenvolvido um diagrama esquemático para representar visualmente a
 - Descrição de hardware com Verilog;
 - Implementação de circuitos em FPGA.
 
+## 🎥 Demonstração do projeto
+
+Confira o vídeo abaixo para visualizar o funcionamento do projeto na prática:
+
+▶️ **[Assistir ao vídeo de demonstração](https://drive.google.com/file/d/1P9nCEpDWtgPM9lRqYRXjF7aza_tK0MEI/view?usp=sharing)**
+
 ---
+
