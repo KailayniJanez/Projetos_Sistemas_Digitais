@@ -1,7 +1,5 @@
 # 🔢 Decodificador para Display de 7 Segmentos
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Verilog-HDL-blue?style=for-the-badge&logo=verilog](https://img.shields.io/badge/Verilog-HDL-blue?style=for-the-badge\&logo=verilog)" />   \<img src="[https://img.shields.io/badge/Intel-Quartus%20Prime-0071C5?style=for-the-badge&logo=intel](https://img.shields.io/badge/Intel-Quartus%20Prime-0071C5?style=for-the-badge\&logo=intel)" />   \<img src="[https://img.shields.io/badge/FPGA-Cyclone%20V-green?style=for-the-badge](https://img.shields.io/badge/FPGA-Cyclone%20V-green?style=for-the-badge)" /> \</p>
-
 ## 📌 Sobre o projeto
 
 Este projeto consiste no desenvolvimento de um **decodificador para display de 7 segmentos**, utilizando lógica combinacional e a linguagem Verilog HDL.
@@ -73,8 +71,3 @@ Também foi desenvolvido um diagrama esquemático para representar visualmente a
 - Implementação de circuitos em FPGA.
 
 ---
-
-\<p align="center">
-&#x20; Desenvolvido como atividade prática da disciplina de Sistemas Digitais.
-\</p>
-
