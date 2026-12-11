@@ -52,16 +52,6 @@ Implementação de um circuito de processamento de imagem utilizando componentes
 
 ---
 
-### 🖥️ 05. Processador de 16 Bits
-
-Desenvolvimento de um processador composto por registradores, memória, multiplexadores, ULA e unidade de controle baseada em máquina de estados.
-
-**Principais conceitos:** arquitetura de computadores, ciclo de instrução, barramentos e operações aritméticas.
-
-[📂 Acessar projeto](Processador_16bits/)
-
----
-
 ## 🛠️ Ferramentas e tecnologias
 
 | Tecnologia          | Aplicação                                  |
@@ -102,9 +92,6 @@ Projetos_Sistemas_Digitais/
 │
 ├── Lab6_Filtro-sem-HDL/
 │   └── Processamento de imagem
-│
-└── Processador_16bits/
-    └── Processador de 16 bits
 ```
 
 ## 🎓 Contexto acadêmico
